@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=x, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <button>CLICK ME</button>
+    <h1> Hey Hii</h1>
+
+    <script>
+
+        const btn = document.querySelector("button")
+
+        btn.addEventListener("click", ()=>{
+            btn.classList.toggle("change")
+            const newDiv = document.createElement("div");
+            newDiv.textContent = "I was made by JS!";
+            newDiv.classList.add("card");
+            document.body.appendChild(newDiv); 
+        })
+
+    </script>
+</body>
+</html>
